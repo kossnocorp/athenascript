@@ -1,0 +1,9 @@
+{
+  "files": [],
+  "references": [],
+  // NOTE: These options are irrelevant but needed to silent the linter.
+  "compilerOptions": {
+    "forceConsistentCasingInFileNames": true,
+    "strict": true
+  }
+}

@@ -1,0 +1,13 @@
+[tools]
+# Stack
+rust = "stable"
+node = { version = "lts", postinstall = "corepack enable && node -v > .nvmrc" }
+pnpm = "latest"
+# Tools
+cargo-binstall = "latest" # Install Rust-based binaries instead of compiling
+opencode = "latest" # AI agent
+
+[settings]
+experimental = true # Enable extra features
+cargo.binstall = true # Enable cargo binstall
+idiomatic_version_file_enable_tools = ["rust"] # Consume Rust toolchain settings from rust-toolchain.toml
