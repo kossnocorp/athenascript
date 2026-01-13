@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "Base",
+  "include": ["${configDir}/*.ts", "${configDir}/src/**/*.ts"],
+  "compilerOptions": {
+    // Resolve
+    "rootDir": "${configDir}",
+    "paths": {},
+    // Output
+    "target": "esnext",
+    "outDir": "${configDir}/.ts",
+    "tsBuildInfoFile": "${configDir}/.ts/tsconfig.tsbuildinfo",
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    // Modules
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "allowImportingTsExtensions": false,
+    // Env
+    "lib": ["ESNext"],
+    "types": ["node"],
+    // Checks
+    "skipLibCheck": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "forceConsistentCasingInFileNames": true,
+    // Project references
+    "composite": true,
+    "incremental": true
+  }
+}

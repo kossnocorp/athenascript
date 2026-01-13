@@ -1,6 +1,6 @@
 {
   "files": [],
-  "references": [],
+  "references": [{ "path": "./pkgs/benchmark/" }],
   // NOTE: These options are irrelevant but needed to silent the linter.
   "compilerOptions": {
     "forceConsistentCasingInFileNames": true,
